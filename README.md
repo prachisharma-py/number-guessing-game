@@ -36,7 +36,7 @@ It’s a great beginner-level project for learning about:
   - `random` – for generating the secret number
 
 - **Files**:
-  - `main.py`: Contains all game logic
+  - `number_guessing.py`: Contains all game logic
   - `number_guessing_art.py`: Holds the ASCII logo for display
 
 ---
